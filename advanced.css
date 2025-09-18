@@ -1,0 +1,22 @@
+input[type="text"]{
+    border: 3px solid orangered;
+}
+input[type="password"]{
+    border: 3px solid peru;
+}
+ul>li{
+    color: purple;
+}
+h1+p{
+    font-weight: bold;
+    color: peru;
+}
+a:hover{
+    color: red;
+}
+li:nth-child(2){
+    background-color: rosybrown;
+}
+div:not(.div3){
+    border: dashed orange;
+}
